@@ -16,10 +16,11 @@ Each task lives in its own subfolder as a self-contained `.md` brief.
 | [t009](t009/t009.md) | Port a Brake Diagnostics Module from C to Rust | Hard | Language port, UDS protocol |
 
 ## Running a task
-1. Give the participant only the task `.md`, in a fresh empty working directory.
+1. Give the participant only the task `.md` — plus the data file next to it for the tasks that
+   have one (`t002_brake_wear.csv`, `t004_vehicle_data.xlsx`) — in a fresh empty working directory.
 2. Record: tool used, wall-clock time, number of prompts, and whether the deliverable
    satisfies each bullet under *Requirements*, *Testing*, and *Expected Deliverables*.
 3. Score against the *Evaluation Criteria* section of the task.
 
-Tasks t003, t005, t008 and t009 embed or specify their own starting source code, so every
+Tasks t003, t005, t006, t008 and t009 embed or specify their own starting source code, so every
 tool starts from an identical state.
