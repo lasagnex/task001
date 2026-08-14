@@ -14,6 +14,7 @@ Each task lives in its own subfolder as a self-contained `.md` brief.
 | [t007](t007/t007.md) | ABS Controller with Vehicle Simulation | Hard | Control software, fixed point |
 | [t008](t008/t008.md) | Hunt an Intermittent Fault in Brake ECU Firmware | Hard | Concurrency debugging, RTOS |
 | [t009](t009/t009.md) | Port a Brake Diagnostics Module from C to Rust | Hard | Language port, UDS protocol |
+| [t010](t010/t010.md) | Add an `xdd`/`.xdc` Format to `canmatrix` | Hard | Large open-source repo integration |
 
 ## Running a task
 1. Give the participant only the task `.md` — plus the data file next to it for the tasks that
@@ -24,3 +25,5 @@ Each task lives in its own subfolder as a self-contained `.md` brief.
 
 Tasks t003, t005, t006, t008 and t009 embed or specify their own starting source code, so every
 tool starts from an identical state.
+
+Task t010 runs against an external open-source repository (`canmatrix`); pinned to a specific commit.
