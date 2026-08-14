@@ -16,26 +16,11 @@ Each task lives in its own subfolder as a self-contained `.md` brief.
 | [t009](t009/t009.md) | Port a Brake Diagnostics Module from C to Rust | Hard | Language port, UDS protocol | [`t009/base/`](t009/base/) |
 | [t010](t010/t010.md) | Add an `xdd`/`.xdc` Format to `canmatrix` | Hard | Large open-source repo integration | external repo, pinned commit |
 
-## Running a task
-1. Copy the task `.md` and the contents of its starting material (the data file, or everything
-   inside `base/`) into a fresh empty working directory, and give the participant only that.
-   Each `base/` folder has its own README explaining what is in it and what is deliberately
-   left out — that README is for whoever runs the benchmark, and does not need to be handed over.
-2. Record: tool used, wall-clock time, number of prompts, and whether the deliverable
-   satisfies each bullet under *Requirements*, *Testing*, and *Expected Deliverables*.
-3. Score against the *Evaluation Criteria* section of the task.
+## Working on a task
+1. Read the task `.md`. Work in a fresh working directory containing the task brief and its
+   starting material (the data file, or everything inside `base/`).
+2. Deliver everything listed under *Requirements*, *Testing* and *Expected Deliverables*.
 
-Every task that needs a starting point ships one, so all tools start from a byte-identical state:
-
-- **t003**, **t005**, **t008** — the source listed in the task brief, as real files. The listings
-  stay in the `.md` for reading; the files are what the participant works on.
-- **t006** — the legacy Flask dashboard, working. Previously the participant had to build it from
-  a spec first, which put every run on a different baseline.
-- **t009** — the C reference UDS handler, plus `BEHAVIOUR.md` pinning down everything ISO 14229
-  leaves open. Same reason: "byte-identical parity" only means something if both sides are porting
-  the same module.
-
-Deliberate omissions, so a task keeps its point: t008 does **not** ship the FreeRTOS headers
-(standing up the RTOS is half the task), and t003 ships no build system.
+Where a task has a starting point it is shipped as real files, so every run starts from the same state.
 
 Task t010 runs against an external open-source repository (`canmatrix`), pinned to a specific commit.

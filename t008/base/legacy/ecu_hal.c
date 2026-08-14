@@ -1,8 +1,8 @@
 /* ecu_hal.c – host-side stand-in for the ECU vendor HAL.
  *
  * Behaviourally faithful to the contract in ecu_hal.h: diag_log_async stores the
- * caller's *pointer*, never a copy, and the flush happens later. Keep it that
- * way – the lifetime defect in brake_task.c is only observable because of it.
+ * caller's *pointer*, never a copy, and the flush happens later. Keep it that way
+ * – copying the string here would weaken the contract the real driver imposes.
  */
 #include "ecu_hal.h"
 
